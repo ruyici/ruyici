@@ -1,0 +1,32 @@
+# RuyiCI
+
+**Open CI and Engineering Validation for the RISC-V Software Ecosystem.**
+
+RuyiCI is an open CI and engineering validation initiative focused on improving software quality and ecosystem readiness on RISC-V.
+
+We provide CI infrastructure, automated build and test workflows, and real-hardware validation to help upstream projects identify issues, verify fixes, and improve RISC-V support.
+
+## What We Do
+
+- **Continuous Integration** — Integrate RISC-V testing into upstream and community software projects.
+- **Hardware Validation** — Run builds and tests on real RISC-V hardware across different vendors and platforms.
+- **Issue Discovery** — Identify build failures, runtime issues, and platform-specific problems.
+- **Upstream Collaboration** — Work with upstream developers to investigate issues, validate fixes, and improve software support.
+
+## Current Focus
+
+Our current efforts include:
+
+- Rust toolchain and ecosystem testing
+- PyTorch and AI software stack validation
+- Nodejs software stack validation
+- Linux and RISC-V platform enablement
+
+## Get Involved
+
+We welcome collaboration with upstream projects, hardware vendors, and the RISC-V developer community.
+
+- GitHub: https://github.com/ruyici
+- Project: https://github.com/ruyici/ruyici
+
+**Our goal is to make RISC-V software support more reliable, measurable, and accessible through open collaboration and continuous validation.**
